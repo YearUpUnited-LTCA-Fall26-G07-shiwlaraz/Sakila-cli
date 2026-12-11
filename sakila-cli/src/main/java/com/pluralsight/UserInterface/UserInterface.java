@@ -1,8 +1,8 @@
-package com.pluralsight;
+package com.pluralsight.UserInterface;
 
+import com.pluralsight.data.FilmDAO;
 import com.pluralsight.models.Film;
 
-import java.sql.SQLException;
 import java.util.List;
 
 public class UserInterface {

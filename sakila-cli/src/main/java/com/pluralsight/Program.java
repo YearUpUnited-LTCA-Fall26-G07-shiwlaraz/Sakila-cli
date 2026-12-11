@@ -1,9 +1,7 @@
 package com.pluralsight;
 
-import com.pluralsight.models.Film;
-import org.apache.commons.dbcp2.BasicDataSource;
+import com.pluralsight.UserInterface.UserInterface;
 
-import java.io.FileWriter;
 import java.sql.*;
 
 public class Program {

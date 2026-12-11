@@ -1,4 +1,4 @@
-package com.pluralsight;
+package com.pluralsight.data;
 
 import com.pluralsight.models.Film;
 import org.apache.commons.dbcp2.BasicDataSource;
@@ -58,7 +58,6 @@ public class FilmDAO {
                 }
             }
         }
-
         return films;
     }
 }

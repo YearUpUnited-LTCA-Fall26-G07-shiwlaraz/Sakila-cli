@@ -1,26 +1,26 @@
 package com.pluralsight.models;
 
 public class Film {
-    private int flimId;
+    private int filmId;
     private String title;
     private String description;
     private int length;
     private String rating;
 
-    public Film(int flimId, String title, String description, int length, String rating) {
-        this.flimId = flimId;
+    public Film(int filmId, String title, String description, int length, String rating) {
+        this.filmId = filmId;
         this.title = title;
         this.description = description;
         this.length = length;
         this.rating = rating;
     }
 
-    public int getFlimId() {
-        return flimId;
+    public int getFilmId() {
+        return filmId;
     }
 
-    public void setFlimId(int flimId) {
-        this.flimId = flimId;
+    public void setFilmId(int filmId) {
+        this.filmId = filmId;
     }
 
     public String getTitle() {
@@ -58,7 +58,7 @@ public class Film {
     @Override
     public String toString() {
         return "Film{" +
-                "flimId=" + flimId +
+                "flimId=" + filmId +
                 ", title='" + title + '\'' +
                 ", description='" + description + '\'' +
                 ", length=" + length +
